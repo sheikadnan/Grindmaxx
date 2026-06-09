@@ -1,0 +1,6 @@
+{
+  "name": "Daily Habits",
+  "description": "A leaderboard-based daily habits app with randomized, simple life quests that help build healthy habits and tracks your standing on a dynamic leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
